@@ -1,0 +1,17 @@
+{
+  "name": "d2c-brand-onboarding-api",
+  "version": "1.0.0",
+  "description": "D2C Brand Onboarding & Tracking System API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["d2c", "brand", "onboarding", "api"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sql.js": "^1.13.0"
+  }
+}
